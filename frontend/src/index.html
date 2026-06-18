@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three-Tier Kubernetes App</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Kubernetes practice lab</p>
+        <h1>Three-Tier Todo App</h1>
+        <p>
+          Frontend talks to an API, and the API persists data in MySQL.
+        </p>
+      </section>
+
+      <section class="panel">
+        <form id="todo-form" class="todo-form">
+          <input
+            id="todo-input"
+            type="text"
+            maxlength="255"
+            placeholder="Add a deployment task"
+            autocomplete="off"
+          />
+          <button type="submit">Add</button>
+        </form>
+
+        <div class="status-row">
+          <span id="api-status" class="status">Checking API...</span>
+          <button id="refresh-button" type="button">Refresh</button>
+        </div>
+
+        <ul id="todo-list" class="todo-list"></ul>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
+
